@@ -1,0 +1,203 @@
+
+
+img{
+  width:  100px;
+  height: 190px;
+ 
+}
+
+.nav-bar{
+  display:flex;
+  justify-content:space-between;
+  background-color:white;
+  padding:8px;
+  color:black;
+  font-weight: bold;
+  
+}
+
+.brand{
+  font-weight: bolder;
+  width:20%;
+  text-align: center;
+  font-weight: normal;
+
+}
+.search-bar{
+  width:20%;
+
+}
+.search-bar input{
+  width:100%;
+  text-align: center;
+
+}
+.cart{
+  width:20%;
+  text-align: center;
+}
+.wishlist{
+  width:20%;
+  text-align: center;
+}
+.image-navar{
+  display:flex;
+  justify-content:space-between;
+
+  
+
+}
+.image-navar2{
+  display:flex;
+  justify-content:space-between;
+}
+.menu-bar{
+  display:flex;
+  justify-content:space-between;
+
+}
+.nav-bar-wrapper{
+  display:flex;
+  justify-content:space-between;
+  background-color:hotpink;
+  color:white;
+  height: 50px;  
+
+
+}
+.wishlist-image{
+  width:  30px;
+  height: 30px;
+  margin: 5px
+}
+.cart-image{
+  width:  30px;
+  height: 30px;
+  margin: 5px
+}
+.myntra-logo{
+  width:  90px;
+  height: 45px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto
+}
+.btn-wishlist{
+  background-color: hotpink;
+  color:white;
+  border-style: outset;
+  border-color:white;
+
+
+}
+.btn-addtocart{
+  background-color:white;
+  color:black;
+  border: none;
+  border-style: outset;
+
+}
+.wishListMessage{
+color:hotpink;
+}
+.upload-product-detail{
+  width:  30px;
+  height: 30px;
+  margin: 5px
+}
+.product-detail-card{
+  display: grid;
+  justify-items: center;
+  align-items: center;
+}
+.productdetails-display{
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+p.product-add-msg {
+  color: rgb(255, 105, 180);
+}
+b.product-add-detail{
+  color: rgb(255, 105, 180);
+}
+.con{
+  display:flex;
+  justify-content:center;
+  align-items: center;
+  gap:4rem;
+}
+.cont{
+  
+  justify-content:center;
+  align-items: center;
+}
+h2.brandNamedisplay{
+  font-size: 3rem;
+  color: black;
+}
+.navbar-filter{
+  display:flex;
+  justify-content:center;
+  align-items: center;
+  gap:2rem;
+  
+}
+.brand{
+  
+  
+  text-align: center;
+
+  text-decoration: none;
+  color: black;
+}
+.home-display{
+  display:flex;
+  justify-content:space-between;
+
+}
+.home-logo{
+  width:  40px;
+  height: 40px;
+  margin: 5px
+}
+
+.item-menu{
+  display:flex;
+}
+
+.bg{
+  width: 1800px;
+  height:500px;
+  position: absolute;
+  background-image:url("./gallery/wallp5.jpg" ) ;
+}
+.bg-upload-image{
+  width: 1500px;
+  height:1500px;
+  background-image:url("./gallery/wallp8.jpg" ) ;
+}
+.home-img{
+  width: 1400px;
+  height:500px;
+}
+.btn-wishlist-cart{
+  background-color: hotpink;
+  color:white;
+  border-style: outset;
+  border-color:white;
+  width: 44%;
+  height:40%;
+  font-size: 10px;
+
+}
+.btn-addtocart-cart{
+  background-color: white;
+  color:black;
+  border-style: outset;
+  border-color:white;
+  width: 44%;
+  height:40%;
+  font-size: 10px;
+
+}
